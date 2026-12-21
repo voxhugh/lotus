@@ -35,6 +35,12 @@
       "directory": "tcp-ip",
       "title": "TCP/IP",
       "description": "TCP/IP 网络与协议。"
+    },
+    {
+      "branch": "agent",
+      "directory": "agent",
+      "title": "Agent",
+      "description": "智能体与 Vibe Coding。"
     }
   ]
 }
