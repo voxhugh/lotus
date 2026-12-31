@@ -10,25 +10,25 @@
       "branch": "asm",
       "directory": "assembly",
       "title": "Assembly",
-      "description": "汇编与底层相关知识。"
+      "description": "寄存器、指令、内存与函数调用。"
     },
     {
       "branch": "lnx",
       "directory": "linux",
       "title": "Linux",
-      "description": "Linux 系统与开发相关知识。"
+      "description": "命令行、系统管理、进程线程、网络与构建调试。"
     },
     {
       "branch": "py",
       "directory": "python",
       "title": "Python",
-      "description": "Python 语言相关笔记。"
+      "description": "控制流、数据结构、文件 IO、异常与标准库。"
     },
     {
       "branch": "sql",
       "directory": "sql",
       "title": "SQL",
-      "description": "SQL 与数据库相关知识。"
+      "description": "数据组织、关系型数据库与 SQL 操作。"
     },
     {
       "branch": "tcp-ip",
