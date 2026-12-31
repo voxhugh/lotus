@@ -16,13 +16,13 @@
       "branch": "lnx",
       "directory": "linux",
       "title": "Linux",
-      "description": "命令行、系统管理、进程线程、网络与构建调试。"
+      "description": "系统与开发。"
     },
     {
       "branch": "py",
       "directory": "python",
       "title": "Python",
-      "description": "控制流、数据结构、文件 IO、异常与标准库。"
+      "description": "语言与应用。"
     },
     {
       "branch": "sql",
