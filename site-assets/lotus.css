@@ -56,6 +56,15 @@
   color: var(--md-primary-bg-color);
 }
 
+/* Keep the site title as the home link; use the compact GitHub icon for the repository entry. */
+.md-header__button.md-logo {
+  display: none;
+}
+
+.md-source__repository {
+  display: none;
+}
+
 .md-header .md-search__input {
   background: rgba(100, 116, 139, 0.09);
   border-radius: 0.55rem;
@@ -141,14 +150,6 @@
   border-bottom: 1px solid var(--lotus-border);
 }
 
-.lotus-kicker {
-  margin: 0 0 0.65rem !important;
-  color: var(--lotus-muted);
-  font-size: 0.65rem;
-  font-weight: 700;
-  letter-spacing: 0.13em;
-}
-
 .lotus-lead {
   max-width: 42rem;
   margin: 0 0 0.55rem !important;
@@ -167,12 +168,6 @@
 .lotus-card-title {
   font-size: 0.98rem;
   font-weight: 650;
-}
-
-.lotus-footer-note {
-  margin-top: 2.25rem;
-  color: var(--lotus-muted);
-  font-size: 0.72rem;
 }
 
 .md-typeset table:not([class]) {
