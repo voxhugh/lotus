@@ -115,8 +115,8 @@ def make_homepage(topics: list[dict[str, str]]) -> str:
         description = topic["description"] or f"浏览 {title} 相关笔记。"
         directory = topic["directory"]
         lines.extend([
-            f"-   <span class=\"lotus-card-title\">{title}</span>", "", "    ---", "",
-            f"    {description}", "", f"    [进入主题 →]({directory}/index.md)", "",
+            f"-   <span class=\"lotus-card-title\">[{title}]({directory}/index.md)</span>", "", "    ---", "",
+            f"    {description}", "",
         ])
     lines.extend(["</div>", ""])
     return "\n".join(lines)
