@@ -102,11 +102,9 @@ def make_homepage(topics: list[dict[str, str]]) -> str:
     lines = [
         "# Lotus", "",
         '<section class="lotus-intro" markdown>',
-        '<p class="lotus-kicker">PERSONAL KNOWLEDGE ARCHIVE</p>',
-        '<p class="lotus-lead">把好奇心留下来，把理解沉淀下来。</p>',
-        '<p class="lotus-description">Lotus 是一份持续生长的个人技术笔记。各主题独立维护，统一汇集、浏览与检索。</p>',
+        '<p class="lotus-lead">不断理解，再删繁就简。</p>',
+        '<p class="lotus-description">把学习、研究与实践中真正理解的内容，整理成简洁、可复用的笔记。</p>',
         "</section>", "",
-        "## 按主题浏览", "",
         '<div class="grid cards" markdown>', "",
     ]
     for topic in topics:
@@ -117,10 +115,7 @@ def make_homepage(topics: list[dict[str, str]]) -> str:
             f"-   <span class=\"lotus-card-title\">{title}</span>", "", "    ---", "",
             f"    {description}", "", f"    [进入主题 →]({directory}/index.md)", "",
         ])
-    lines.extend([
-        "</div>", "",
-        '<p class="lotus-footer-note">内容从各主题分支自动构建。新增主题只需登记在 <code>notes-branches.json</code> 中。</p>', "",
-    ])
+    lines.extend(["</div>", ""])
     return "\n".join(lines)
 
 
