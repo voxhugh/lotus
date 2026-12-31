@@ -56,9 +56,19 @@
   color: var(--md-primary-bg-color);
 }
 
-/* Keep the site title as the home link; use the compact GitHub icon for the repository entry. */
+/* The Lotus mark is the compact entry point to the source repository. */
 .md-header__button.md-logo {
-  display: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.4rem;
+  height: 2.4rem;
+  margin: 0 0.25rem 0 0.1rem;
+}
+
+.md-header__button.md-logo img {
+  width: 1.75rem;
+  height: 1.75rem;
 }
 
 .md-source__repository {
