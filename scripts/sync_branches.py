@@ -17,6 +17,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "generated_docs"
 MANIFEST = ROOT / "notes-branches.json"
 STYLE_SOURCE = ROOT / "site-assets" / "lotus.css"
+LOGO_SOURCE = ROOT / "site-assets" / "lotus.svg"
+SCRIPT_SOURCE = ROOT / "site-assets" / "lotus.js"
 EXCLUDED_ROOT_FILES = {".gitignore", ".gitattributes", ".gitmodules", ".nojekyll"}
 EXCLUDED_DIRS = {".github", ".git", "site", "generated_docs", "__pycache__"}
 LINK_PATTERN = re.compile(r"(?P<prefix>\]\()(?P<url><[^>]+>|[^)\s]+)(?P<suffix>[^)]*\))")
@@ -103,8 +105,9 @@ def make_homepage(topics: list[dict[str, str]]) -> str:
         "# Lotus", "",
         '<section class="lotus-intro" markdown>',
         '<p class="lotus-lead">不断理解，再删繁就简。</p>',
-        '<p class="lotus-description">把学习、研究与实践中真正理解的内容，整理成简洁、可复用的笔记。</p>',
+        '<p class="lotus-description">从语言与系统原理出发，记录技术问题的理解与实践。</p>',
         "</section>", "",
+        "## 索引", "",
         '<div class="grid cards" markdown>', "",
     ]
     for topic in topics:
@@ -192,8 +195,9 @@ def main() -> int:
     if not (ROOT / "mkdocs.yml").is_file():
         print("Run this script from the Lotus repository.", file=sys.stderr)
         return 2
-    if not STYLE_SOURCE.is_file():
-        raise RuntimeError(f"Missing site stylesheet: {STYLE_SOURCE}")
+    for asset in (STYLE_SOURCE, LOGO_SOURCE, SCRIPT_SOURCE):
+        if not asset.is_file():
+            raise RuntimeError(f"Missing site asset: {asset}")
 
     if DOCS.exists():
         shutil.rmtree(DOCS)
@@ -202,6 +206,12 @@ def main() -> int:
     styles_dir = DOCS / "stylesheets"
     styles_dir.mkdir(parents=True, exist_ok=True)
     shutil.copy2(STYLE_SOURCE, styles_dir / "lotus.css")
+    assets_dir = DOCS / "assets"
+    assets_dir.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(LOGO_SOURCE, assets_dir / "lotus.svg")
+    scripts_dir = DOCS / "javascripts"
+    scripts_dir.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(SCRIPT_SOURCE, scripts_dir / "lotus.js")
 
     for topic in topics:
         copy_branch(topic, DOCS / topic["directory"])
