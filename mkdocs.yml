@@ -1,7 +1,7 @@
 site_name: Lotus
 site_description: A personal knowledge archive
 site_url: https://voxhugh.github.io/lotus/
-repo_url: https://github.com/voxhugh/lotus
+favicon: assets/lotus.svg
 docs_dir: generated_docs
 
 # Keep the interface quiet; let the notes take visual priority.
