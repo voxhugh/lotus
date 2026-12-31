@@ -1,13 +1,13 @@
 site_name: Lotus
 site_description: A personal knowledge archive
 site_url: https://voxhugh.github.io/lotus/
-favicon: assets/lotus.svg
 docs_dir: generated_docs
 
 # Keep the interface quiet; let the notes take visual priority.
 theme:
   name: material
   logo: assets/lotus.svg
+  favicon: assets/lotus.svg
   language: zh
   palette:
     - media: "(prefers-color-scheme: light)"
