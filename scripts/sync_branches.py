@@ -105,7 +105,7 @@ def make_homepage(topics: list[dict[str, str]]) -> str:
         "# Lotus", "",
         '<section class="lotus-intro" markdown>',
         '<p class="lotus-lead">不断理解，再删繁就简。</p>',
-        '<p class="lotus-description">从语言与系统原理出发，记录技术问题的理解与实践。</p>',
+        '<p class="lotus-description">把原理弄明白，把实践留下来。</p>',
         "</section>", "",
         "## 索引", "",
         '<div class="grid cards" markdown>', "",
@@ -115,8 +115,8 @@ def make_homepage(topics: list[dict[str, str]]) -> str:
         description = topic["description"] or f"浏览 {title} 相关笔记。"
         directory = topic["directory"]
         lines.extend([
-            f"-   <span class=\"lotus-card-title\">[{title}]({directory}/index.md)</span>", "", "    ---", "",
-            f"    {description}", "",
+            f"-   <span class=\"lotus-card-title\">{title}</span>", "", "    ---", "",
+            f"    {description}", "", f"    [查看 →]({directory}/index.md)", "",
         ])
     lines.extend(["</div>", ""])
     return "\n".join(lines)
