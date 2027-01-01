@@ -182,6 +182,18 @@
   font-weight: 650;
 }
 
+/* Keep the topic entry independent from its title and easy to spot. */
+.md-typeset .grid.cards > ul > li > p:last-child a {
+  color: var(--md-accent-fg-color);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.md-typeset .grid.cards > ul > li > p:last-child a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
 .md-typeset table:not([class]) {
   display: table;
   width: 100%;
