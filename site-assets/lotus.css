@@ -182,16 +182,37 @@
   font-weight: 650;
 }
 
-/* Keep the topic entry independent from its title and easy to spot. */
-.md-typeset .grid.cards > ul > li > p:last-child a {
-  color: var(--md-accent-fg-color);
-  font-weight: 600;
-  text-decoration: none;
+/* Make each topic card one clear, full-area link. */
+.md-typeset .grid.cards > ul > li {
+  position: relative;
 }
 
-.md-typeset .grid.cards > ul > li > p:last-child a:hover {
-  text-decoration: underline;
-  text-underline-offset: 0.18em;
+.lotus-card-link {
+  display: block;
+  color: inherit !important;
+  text-decoration: none !important;
+}
+
+.lotus-card-link::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.lotus-card-link:focus-visible::after {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 3px;
+  border-radius: 0.8rem;
+}
+
+.lotus-card-title,
+.lotus-card-description {
+  display: block;
+}
+
+.lotus-card-description {
+  margin-top: 0.35rem;
+  color: var(--lotus-muted);
 }
 
 .md-typeset table:not([class]) {
