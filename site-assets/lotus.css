@@ -183,6 +183,10 @@
 }
 
 /* Keep the topic entry on the title row with a comfortable touch target. */
+.lotus-card-heading > p {
+  margin: 0;
+}
+
 .lotus-card-heading {
   display: flex;
   align-items: center;
