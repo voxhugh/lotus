@@ -117,6 +117,7 @@ def make_homepage(topics: list[dict[str, str]]) -> str:
         lines.extend([
             f'-   <div class="lotus-card-heading" markdown>',
             f'        <span class="lotus-card-title">{title}</span>',
+            "",
             f'        [↗]({directory}/index.md){{ .lotus-card-entry aria-label="进入 {title} 笔记" title="进入 {title} 笔记" }}',
             "    </div>", "", "    ---", "",
             f"    {description}", "",
