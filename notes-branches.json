@@ -10,25 +10,25 @@
       "branch": "asm",
       "directory": "assembly",
       "title": "Assembly",
-      "description": "寄存器、指令、内存与函数调用。"
+      "description": "汇编语言与指令集。"
     },
     {
       "branch": "lnx",
       "directory": "linux",
       "title": "Linux",
-      "description": "系统与开发。"
+      "description": "Linux 命令行与开发环境。"
     },
     {
       "branch": "py",
       "directory": "python",
       "title": "Python",
-      "description": "语言与应用。"
+      "description": "Python 语言。"
     },
     {
       "branch": "sql",
       "directory": "sql",
       "title": "SQL",
-      "description": "数据组织、关系型数据库与 SQL 操作。"
+      "description": "关系数据库与 SQL。"
     },
     {
       "branch": "tcp-ip",
