@@ -104,8 +104,8 @@ def make_homepage(topics: list[dict[str, str]]) -> str:
     lines = [
         "# Lotus", "",
         '<section class="lotus-intro" markdown>',
-        '<p class="lotus-lead">不断理解，再删繁就简。</p>',
-        '<p class="lotus-description">把原理弄明白，把实践留下来。</p>',
+        '<p class="lotus-lead">桃李不言，下自成蹊。</p>',
+        '<p class="lotus-description">不断理解，再删繁就简。</p>',
         "</section>", "",
         "## 索引", "",
         '<div class="grid cards" markdown>', "",
