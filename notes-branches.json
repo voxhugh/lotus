@@ -41,6 +41,12 @@
       "directory": "agent",
       "title": "Agent",
       "description": "智能体与 Vibe Coding。"
+    },
+    {
+      "branch": "git",
+      "directory": "git",
+      "title": "Git",
+      "description": "版本控制与协作。"
     }
   ]
 }
