@@ -188,7 +188,7 @@ print(f'Debugging {bugs=}')		# x= 输出为 x=value
 
 `str(x)`			  # 转为字符串
 
-`repr(x)`			# 转为字符串（保留 ' 和 \）
+`repr(x)`			# 转为字符串（保留 ' 和 \\）
 
 `format(...)`		# 插入变量到字符串中（支持位置{0}，关键字{name}）
 
