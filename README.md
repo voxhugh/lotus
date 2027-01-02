@@ -638,8 +638,8 @@ SELECT * FROM student WHERE NAME LIKE '%张%'; -- 名字里面只要有张就可
 
 如果要查找的字符中包含“%”或“_”，“ **’**”，则只要对他们进行转义就可以：
 
-like ‘%ab\%cd%’ //这里要找的是： 包含 ab%cd 字符的字符
+like ‘%ab\\%cd%’ //这里要找的是： 包含 ab%cd 字符的字符
 
 like ‘\_ab%’ //这里要找的是： _ab开头的字符
 
-like ‘%ab\'cd%’ //这里要找的是： 包含 ab'cd 字符的字符
+like ‘%ab\\'cd%’ //这里要找的是： 包含 ab'cd 字符的字符
