@@ -390,6 +390,21 @@
   background: rgba(255, 255, 255, 0.02);
 }
 
+/* Material caps the whole grid at 61rem; let large desktop screens breathe. */
+@media screen and (min-width: 1600px) {
+  .md-grid {
+    width: 96%;
+    max-width: none;
+  }
+
+  .md-content__inner {
+    width: 92%;
+    max-width: none;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
 @media (max-width: 600px) {
   .md-content__inner {
     padding-left: 0.85rem;
