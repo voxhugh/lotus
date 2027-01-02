@@ -6,6 +6,7 @@ docs_dir: generated_docs
 # Keep the interface quiet; let the notes take visual priority.
 theme:
   name: material
+  font: false
   logo: assets/lotus.svg
   favicon: assets/lotus.svg
   language: zh

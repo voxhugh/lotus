@@ -18,6 +18,7 @@ DOCS = ROOT / "generated_docs"
 MANIFEST = ROOT / "notes-branches.json"
 STYLE_SOURCE = ROOT / "site-assets" / "lotus.css"
 LOGO_SOURCE = ROOT / "site-assets" / "lotus.svg"
+DARK_LOGO_SOURCE = ROOT / "site-assets" / "lotus-dark.svg"
 SCRIPT_SOURCE = ROOT / "site-assets" / "lotus.js"
 EXCLUDED_ROOT_FILES = {".gitignore", ".gitattributes", ".gitmodules", ".nojekyll"}
 EXCLUDED_DIRS = {".github", ".git", "site", "generated_docs", "__pycache__"}
@@ -195,7 +196,7 @@ def main() -> int:
     if not (ROOT / "mkdocs.yml").is_file():
         print("Run this script from the Lotus repository.", file=sys.stderr)
         return 2
-    for asset in (STYLE_SOURCE, LOGO_SOURCE, SCRIPT_SOURCE):
+    for asset in (STYLE_SOURCE, LOGO_SOURCE, DARK_LOGO_SOURCE, SCRIPT_SOURCE):
         if not asset.is_file():
             raise RuntimeError(f"Missing site asset: {asset}")
 
@@ -209,6 +210,7 @@ def main() -> int:
     assets_dir = DOCS / "assets"
     assets_dir.mkdir(parents=True, exist_ok=True)
     shutil.copy2(LOGO_SOURCE, assets_dir / "lotus.svg")
+    shutil.copy2(DARK_LOGO_SOURCE, assets_dir / "lotus-dark.svg")
     scripts_dir = DOCS / "javascripts"
     scripts_dir.mkdir(parents=True, exist_ok=True)
     shutil.copy2(SCRIPT_SOURCE, scripts_dir / "lotus.js")

@@ -1,43 +1,115 @@
-/* Lotus: quiet surfaces, restrained accent color, generous reading space. */
+/* Lotus theme: Typora Purple (Cesno) palette on Material for MkDocs. */
+
 :root {
-  --lotus-border: #e4e8ee;
+  --lotus-purple: #8064a9;
+  --lotus-code: #745fb5;
+  --lotus-link: #2aa899;
+  --lotus-link-underline: #bbbbbb;
+  --lotus-border: #e7e7e7;
+  --lotus-surface: #fcfcfc;
   --lotus-card: #ffffff;
-  --lotus-muted: #657184;
-  --lotus-accent: #547493;
+  --lotus-muted: #888888;
+  --lotus-quote-border: rgba(116, 95, 181, 0.2);
+  --lotus-table-border: #dddddd;
+  --lotus-code-block: #fdfdfd;
+  --md-code-font: "Ubuntu Mono", Consolas, Courier, monospace;
 }
 
 [data-md-color-scheme="default"] {
-  --md-default-bg-color: #f8f9fb;
-  --md-default-bg-color--light: #ffffff;
-  --md-default-fg-color: #263244;
-  --md-default-fg-color--light: #526075;
+  --md-default-bg-color: #ffffff;
+  --md-default-bg-color--light: #fcfcfc;
+  --md-default-bg-color--lighter: #f4f2f9;
+  --md-default-bg-color--lightest: #ece7f5;
+  --md-default-fg-color: #444444;
+  --md-default-fg-color--light: #666666;
+  --md-default-fg-color--lighter: #888888;
+  --md-default-fg-color--lightest: #b4b4b4;
   --md-primary-fg-color: #ffffff;
-  --md-primary-fg-color--light: #f7f9fb;
-  --md-primary-fg-color--dark: #eef1f5;
-  --md-primary-bg-color: #263244;
-  --md-primary-bg-color--light: #526075;
-  --md-accent-fg-color: #547493;
-  --md-typeset-a-color: #496b8d;
-  --lotus-border: #e3e8ef;
+  --md-primary-fg-color--light: #fafafa;
+  --md-primary-fg-color--dark: #f1ecf8;
+  --md-primary-bg-color: #8064a9;
+  --md-primary-bg-color--light: #9a82bd;
+  --md-accent-fg-color: #745fb5;
+  --md-typeset-a-color: #2aa899;
+  --md-code-fg-color: #745fb5;
+  --md-code-bg-color: #f4f2f9;
+  --md-code-hl-color: rgba(243, 152, 0, 0.25);
+  --md-code-hl-number-color: #e95295;
+  --md-code-hl-special-color: #e95295;
+  --md-code-hl-function-color: #0094c8;
+  --md-code-hl-constant-color: #f39800;
+  --md-code-hl-keyword-color: #bc64a4;
+  --md-code-hl-string-color: #2aa899;
+  --md-code-hl-name-color: #745fb5;
+  --md-code-hl-operator-color: #a59aca;
+  --md-code-hl-punctuation-color: #745fb5;
+  --md-code-hl-comment-color: #9daab6;
+  --md-code-hl-generic-color: #0094c8;
+  --md-code-hl-variable-color: #f39800;
+  --md-footer-bg-color: #ffffff;
+  --md-footer-fg-color: #666666;
+  --md-footer-fg-color--light: #666666;
+  --md-footer-fg-color--lighter: #888888;
+  --lotus-purple: #8064a9;
+  --lotus-code: #745fb5;
+  --lotus-link: #2aa899;
+  --lotus-link-underline: #bbbbbb;
+  --lotus-border: #e7e7e7;
+  --lotus-surface: #fcfcfc;
   --lotus-card: #ffffff;
-  --lotus-muted: #657184;
+  --lotus-muted: #888888;
+  --lotus-quote-border: rgba(116, 95, 181, 0.2);
+  --lotus-table-border: #dddddd;
+  --lotus-code-block: #fdfdfd;
 }
 
-[data-md-color-scheme="slate"] {
-  --md-default-bg-color: #11161d;
-  --md-default-bg-color--light: #171e27;
-  --md-default-fg-color: #d9e0e9;
-  --md-default-fg-color--light: #a8b4c4;
-  --md-primary-fg-color: #141a22;
-  --md-primary-fg-color--light: #1b232d;
-  --md-primary-fg-color--dark: #0d1117;
-  --md-primary-bg-color: #e2e8f0;
-  --md-primary-bg-color--light: #a8b4c4;
-  --md-accent-fg-color: #9bb5d0;
-  --md-typeset-a-color: #a3c2e1;
-  --lotus-border: #2b3542;
-  --lotus-card: #171e27;
-  --lotus-muted: #a8b4c4;
+[data-md-color-scheme="slate"],
+[data-md-color-scheme="slate"][data-md-color-primary="black"] {
+  --md-default-bg-color: #1b1b1e;
+  --md-default-bg-color--light: #212126;
+  --md-default-bg-color--lighter: #28282e;
+  --md-default-bg-color--lightest: #33333a;
+  --md-default-fg-color: #c5c5cb;
+  --md-default-fg-color--light: #96969e;
+  --md-default-fg-color--lighter: #787880;
+  --md-default-fg-color--lightest: #45454c;
+  --md-primary-fg-color: #202024;
+  --md-primary-fg-color--light: #26262b;
+  --md-primary-fg-color--dark: #17171a;
+  --md-primary-bg-color: #d8d8dd;
+  --md-primary-bg-color--light: #a6a6ae;
+  --md-accent-fg-color: #63c2b4;
+  --md-typeset-a-color: #55b7a8;
+  --md-code-fg-color: #5dbdb0;
+  --md-code-bg-color: #26262b;
+  --md-code-hl-color: rgba(255, 255, 255, 0.08);
+  --md-code-hl-number-color: #cc93b0;
+  --md-code-hl-special-color: #cc93b0;
+  --md-code-hl-function-color: #79b4cf;
+  --md-code-hl-constant-color: #cbab80;
+  --md-code-hl-keyword-color: #c59cc4;
+  --md-code-hl-string-color: #78b6a6;
+  --md-code-hl-name-color: #c5c5cb;
+  --md-code-hl-operator-color: #a2a2ac;
+  --md-code-hl-punctuation-color: #c5c5cb;
+  --md-code-hl-comment-color: #7d7d86;
+  --md-code-hl-generic-color: #79b4cf;
+  --md-code-hl-variable-color: #cbab80;
+  --md-footer-bg-color: #1b1b1e;
+  --md-footer-fg-color: #c5c5cb;
+  --md-footer-fg-color--light: #96969e;
+  --md-footer-fg-color--lighter: #787880;
+  --lotus-purple: #d0d0d6;
+  --lotus-code: #5dbdb0;
+  --lotus-link: #55b7a8;
+  --lotus-link-underline: #4c4c55;
+  --lotus-border: #303036;
+  --lotus-surface: #212126;
+  --lotus-card: #212126;
+  --lotus-muted: #8c8c94;
+  --lotus-quote-border: rgba(93, 189, 176, 0.28);
+  --lotus-table-border: #36363d;
+  --lotus-code-block: #141416;
 }
 
 .md-header {
@@ -69,6 +141,15 @@
   height: 1.75rem;
 }
 
+/* The purple mark is too dark against the night header; swap to the teal one. */
+[data-md-color-scheme="slate"] .md-header__button.md-logo img {
+  display: none;
+}
+
+[data-md-color-scheme="slate"] .md-header__button.md-logo {
+  background: url("../assets/lotus-dark.svg") center / 1.75rem 1.75rem no-repeat;
+}
+
 .md-header__source,
 .md-source,
 .md-source__repository {
@@ -76,7 +157,7 @@
 }
 
 .md-header .md-search__input {
-  background: rgba(100, 116, 139, 0.09);
+  background: rgba(116, 95, 181, 0.08);
   border-radius: 0.55rem;
 }
 
@@ -90,6 +171,7 @@
 }
 
 .md-typeset {
+  font-family: Consolas, "Ubuntu Mono", "Open Sans", "Clear Sans", "Helvetica Neue", Helvetica, Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
   font-size: 0.78rem;
   line-height: 1.82;
 }
@@ -102,19 +184,46 @@
 }
 
 .md-typeset h1 {
-  margin-bottom: 0.8rem;
+  margin-bottom: 1.1rem;
+  font-family: "EB Garamond", Georgia, "Times New Roman", "Songti SC", SimSun, serif;
   font-size: 2.05rem;
-  color: var(--md-default-fg-color);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-align: center;
+  color: var(--lotus-purple);
+}
+
+.md-typeset h1::after {
+  display: block;
+  width: 6rem;
+  height: 2px;
+  margin: 0.35rem auto 0;
+  background: var(--lotus-purple);
+  content: "";
 }
 
 .md-typeset h2 {
   margin-top: 2.3rem;
-  padding-bottom: 0.42rem;
-  border-bottom: 1px solid var(--lotus-border);
+  padding-left: 0.42em;
+  padding-bottom: 0.34rem;
+  border-left: 0.42em solid var(--lotus-purple);
+  border-bottom: 1px solid var(--lotus-purple);
+  color: var(--lotus-purple);
 }
 
 .md-typeset h3 {
   margin-top: 1.6rem;
+  color: var(--lotus-purple);
+}
+
+.md-typeset h4,
+.md-typeset h5,
+.md-typeset h6 {
+  color: var(--lotus-purple);
+}
+
+.md-typeset a:not(.headerlink):not(.lotus-card-link) {
+  border-bottom: 1px solid var(--lotus-link-underline);
 }
 
 .md-nav__link {
@@ -123,8 +232,9 @@
 }
 
 .md-nav__link:hover,
-.md-nav__link--active {
+.md-nav .md-nav__link--active {
   border-radius: 0.35rem;
+  color: var(--md-accent-fg-color);
 }
 
 .md-sidebar__inner {
@@ -140,6 +250,9 @@
   box-shadow: none;
 }
 
+.md-typeset .grid.cards > ul > li:hover {
+  border-color: var(--lotus-purple);
+}
 
 .md-typeset .grid.cards > ul > li > hr,
 .md-typeset .grid.cards > ol > li > hr {
@@ -159,6 +272,7 @@
   line-height: 1.45;
   font-weight: 550;
   letter-spacing: -0.025em;
+  color: var(--lotus-purple);
 }
 
 .lotus-description {
@@ -208,21 +322,72 @@
 .md-typeset table:not([class]) {
   display: table;
   width: 100%;
-  border: 1px solid var(--lotus-border);
+  border: 1px solid var(--lotus-table-border);
   border-radius: 0.65rem;
   overflow: hidden;
 }
 
 .md-typeset table:not([class]) th {
-  background: var(--md-default-bg-color--light);
+  background: var(--lotus-surface);
+}
+
+.md-typeset blockquote {
+  border-left: 0.3rem solid var(--lotus-quote-border);
+  padding-left: 1em;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset code {
+  border-radius: 0.3rem;
+}
+
+.md-typeset pre {
+  border: 1px solid var(--lotus-border);
+  border-radius: 5px;
+  background: var(--lotus-code-block);
 }
 
 .md-typeset pre > code {
+  background: var(--lotus-code-block);
   font-size: 0.73rem;
 }
 
 .md-footer-meta {
+  background: var(--md-default-bg-color);
+  color: var(--lotus-muted);
   border-top: 1px solid var(--lotus-border);
+}
+
+.md-footer-meta .md-copyright,
+.md-footer-meta a {
+  color: var(--lotus-muted);
+}
+
+/* Material's black palette styles .md-header directly, so restate it for slate. */
+[data-md-color-scheme="slate"] .md-header {
+  background: var(--md-primary-fg-color);
+}
+
+[data-md-color-scheme="slate"] .md-search__input {
+  background: rgba(255, 255, 255, 0.07);
+}
+
+[data-md-color-scheme="slate"] .md-search__input::placeholder {
+  color: var(--md-default-fg-color--lighter);
+}
+
+/* In dark mode body copy is the brightest layer, not the navigation. */
+[data-md-color-scheme="slate"] .md-nav__link {
+  color: var(--md-default-fg-color--light);
+}
+
+[data-md-color-scheme="slate"] .md-nav__link:hover,
+[data-md-color-scheme="slate"] .md-nav .md-nav__link--active {
+  color: var(--md-accent-fg-color);
+}
+
+[data-md-color-scheme="slate"] .md-typeset table:not([class]) tbody tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.02);
 }
 
 @media (max-width: 600px) {
